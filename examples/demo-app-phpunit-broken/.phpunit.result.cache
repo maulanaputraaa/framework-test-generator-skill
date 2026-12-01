@@ -1,0 +1,1 @@
+{"version":2,"defects":{"Tests\\DiscountTest::test_calls_the_code_but_asserts_nothing":5},"times":{"Tests\\DiscountTest::test_big_orders_get_a_discount":0.001,"Tests\\DiscountTest::test_small_orders_get_none":0,"Tests\\DiscountTest::test_tautology_placeholder":0,"Tests\\DiscountTest::test_calls_the_code_but_asserts_nothing":0}}
